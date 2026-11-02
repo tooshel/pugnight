@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PUG Night · 3D Printing at HeatSync</title>
+<meta name="description" content="A free, monthly 3D printing night at HeatSync Labs. Troubleshooting, maintenance, CAD help, and hands-on classes. Any printer, any experience level.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧊</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #fbf7f2;
+    --surface: #ffffff;
+    --ink: #1f1a17;
+    --muted: #6b5f57;
+    --line: #e8ddd2;
+    --accent: #e8651a;      /* Prusa-ish orange */
+    --accent-ink: #ffffff;
+    --accent-soft: #fde9dc;
+    --radius: 14px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #171311;
+      --surface: #221c19;
+      --ink: #f3ece6;
+      --muted: #b3a69c;
+      --line: #3a302b;
+      --accent: #ff7a2f;
+      --accent-ink: #1a0f08;
+      --accent-soft: #3a2316;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 400 17px/1.6 Inter, system-ui, sans-serif;
+  }
+  h1, h2, h3 { font-family: "Space Grotesk", system-ui, sans-serif; line-height: 1.15; margin: 0 0 .5em; }
+  a { color: var(--accent); }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 20px; }
+
+  /* Hero: subtle layer-line texture, a nod to FDM prints */
+  header {
+    border-bottom: 1px solid var(--line);
+    background:
+      repeating-linear-gradient(0deg, transparent 0 5px, color-mix(in srgb, var(--accent) 7%, transparent) 5px 6px),
+      var(--bg);
+  }
+  .hero { padding-top: 72px; padding-bottom: 56px; }
+  .eyebrow { font-weight: 600; color: var(--accent); letter-spacing: .08em; text-transform: uppercase; font-size: 13px; margin: 0 0 12px; }
+  .hero h1 { font-size: clamp(40px, 8vw, 72px); letter-spacing: -.02em; }
+  .hero p.lede { font-size: clamp(18px, 2.4vw, 21px); color: var(--muted); max-width: 34em; margin: 0 0 28px; }
+  .next {
+    display: inline-flex; flex-wrap: wrap; gap: 6px 16px; align-items: baseline;
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 14px 18px; margin-bottom: 24px;
+  }
+  .next strong { font-family: "Space Grotesk", sans-serif; font-size: 20px; }
+  .next span { color: var(--muted); }
+  .btns { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn {
+    display: inline-block; text-decoration: none; font-weight: 600;
+    padding: 12px 20px; border-radius: 999px; border: 2px solid var(--accent);
+  }
+  .btn.primary { background: var(--accent); color: var(--accent-ink); }
+  .btn.ghost { color: var(--accent); }
+
+  section { padding: 56px 0; border-bottom: 1px solid var(--line); }
+  section h2 { font-size: clamp(26px, 4vw, 34px); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 24px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }
+  .card h3 { font-size: 19px; margin-bottom: .3em; }
+  .card p { margin: 0; color: var(--muted); }
+
+  .make { background: var(--accent-soft); border: 2px solid var(--accent); border-radius: var(--radius); padding: 24px; margin-top: 24px; }
+  .make h3 { font-size: 24px; }
+  .make p { margin: 0 0 16px; }
+  .make .meta { color: var(--muted); font-size: 15px; }
+  .steps .card { position: relative; padding-top: 56px; }
+  .step {
+    position: absolute; top: 16px; left: 20px;
+    width: 30px; height: 30px; border-radius: 50%;
+    background: var(--accent); color: var(--accent-ink);
+    font: 700 16px/30px "Space Grotesk", sans-serif; text-align: center;
+  }
+  .signup-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; margin: 24px 0 0; }
+  .signup-row .fine { flex: 1 1 260px; }
+
+  details { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 0 20px; margin-top: 12px; }
+  summary { cursor: pointer; font-weight: 600; padding: 16px 0; list-style: none; position: relative; padding-right: 28px; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; position: absolute; right: 0; top: 12px; font-size: 24px; color: var(--accent); }
+  details[open] summary::after { content: "–"; }
+  details p { margin: 0 0 16px; color: var(--muted); }
+
+  .contact { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 24px; }
+  footer { padding: 32px 0 48px; color: var(--muted); font-size: 15px; }
+  .fine { font-size: 15px; color: var(--muted); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hero">
+    <p class="eyebrow">Prusa User Group · HeatSync Labs</p>
+    <h1>PUG Night</h1>
+    <p class="lede">A free 3D printing night on the first Thursday of every month. Bring a failed print, a printer that's acting up, a model idea, or just your curiosity. Any printer, any experience level.</p>
+    <div class="next">
+      <strong id="next-date">First Thursday of every month</strong>
+      <span><!-- TODO: time -->[TIME] · HeatSync Labs, Mesa</span>
+    </div>
+    <div class="btns">
+      <a class="btn primary" href="#class">Take the free class</a>
+      <a class="btn ghost" href="#mailing-list">Get on the mailing list</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="wrap">
+      <h2>What happens at PUG Night</h2>
+      <p>It's a room full of people who love this hobby, plus plenty of space, bright lights, and a whole makerspace of tools. Come for an hour or stay all night.</p>
+      <div class="grid">
+        <div class="card"><h3>Fix failed prints</h3><p>Stringing, warping, spaghetti, layer shifts. Bring the evidence and we'll figure it out together.</p></div>
+        <div class="card"><h3>Maintenance</h3><p>Prusa suggests a once-over every 300 print hours. We'll show you what to check and how.</p></div>
+        <div class="card"><h3>CAD &amp; modeling</h3><p>From your first box in Tinkercad to parametric parts in Onshape or Fusion.</p></div>
+        <div class="card"><h3>Share &amp; challenge</h3><p>Show off a model, trade ideas, or take on a monthly print challenge.</p></div>
+        <div class="card"><h3>The tricky stuff</h3><p>Multi-color, MMU setup, upgrades, even building a printer from scratch.</p></div>
+        <div class="card"><h3>Just curious?</h3><p>You don't need a printer. Come see how it works before you buy one.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="class">
+    <div class="wrap">
+      <h2>Design → Slice → Print</h2>
+      <p>Our free hands-on class takes you through the whole workflow in one night. You walk in with an idea and walk out with something you made. We supply the filament and parts, so no experience or printer is needed.</p>
+      <div class="grid steps">
+        <div class="card"><span class="step">1</span><h3>Design</h3><p>Start from a themed model and make it yours: add your name, a word, or your own shape.</p></div>
+        <div class="card"><span class="step">2</span><h3>Slice</h3><p>Turn it into a print in PrusaSlicer. Learn what layer height, infill, and supports actually do.</p></div>
+        <div class="card"><span class="step">3</span><h3>Print</h3><p>Send it to a Prusa, watch it build, and take it home.</p></div>
+      </div>
+      <!-- Filled in by the script below when there's an upcoming themed class. Edit the MAKES list to add one. -->
+      <div id="make-slot"></div>
+      <p class="signup-row">
+        <a class="btn primary js-signup" href="https://forms.gle/otURjdDXgLFD2WoT9">I'm interested, sign me up</a>
+        <span class="fine">We only have a few printers, so spots are limited. Regular PUG Night is always drop-in.</span>
+      </p>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h2>FAQ</h2>
+
+      <details>
+        <summary>Does it have to be a Prusa?</summary>
+        <p>No! Of course not! Prusas are just what the hosts own and know best. Everyone is welcome, even Bambu owners. :) We're happy to help with any printer, but our experience comes from the printers we own. We love Prusa, and we also just love the hobby, which includes building printers (part of why we were drawn to Prusa in the first place). We've even talked about a Voron build series.</p>
+      </details>
+
+      <details>
+        <summary>I've never 3D printed. Is this for me?</summary>
+        <p>Yes. Lots of people come to see printers in action before they buy one, or to learn what all the settings mean. Ask anything.</p>
+      </details>
+
+      <details>
+        <summary>Do I need to bring a printer?</summary>
+        <p>No. Bring one if you want help with it, or if you want to print your class project on your own machine (that frees up a spot for someone else).</p>
+      </details>
+
+      <details>
+        <summary>Will you fix my printer?</summary>
+        <p>Maybe? We're all volunteers and we're here because we enjoy the hobby. Our goal is to give you the knowledge and confidence to fix and maintain your printer yourself.</p>
+      </details>
+
+      <details>
+        <summary>Does it cost anything?</summary>
+        <p>No. PUG Night and the Design → Slice → Print class are both free.</p>
+      </details>
+
+      <details>
+        <summary>Do I have to sign up?</summary>
+        <p>Only for the Design → Slice → Print class, because printer time is limited. For everything else, just show up.</p>
+      </details>
+
+      <details>
+        <summary>Can kids come?</summary>
+        <p>Yes. Anyone under 18 needs a parent or guardian with them.</p>
+      </details>
+
+      <details>
+        <summary>Anything I need to do before using tools?</summary>
+        <p>HeatSync requires a liability waiver before you use any tools. It takes a minute, and you only have to sign it once.</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="mailing-list">
+    <div class="wrap">
+      <h2>Stay in the loop</h2>
+      <p>Class announcements and monthly themes go out on the mailing list first.</p>
+      <div class="btns">
+        <!-- TODO: real links -->
+        <a class="btn primary" href="[MAILING LIST LINK]">Join the mailing list</a>
+        <a class="btn ghost" href="[MEETUP LINK]">Find us on Meetup</a>
+      </div>
+      <div class="contact">
+        <div class="card"><h3>Sheldon</h3><p><a href="mailto:sheldon@tooshel.com">sheldon@tooshel.com</a></p></div>
+        <div class="card"><h3>Michelle</h3><p><a href="mailto:Mmueller1227@gmail.com">Mmueller1227@gmail.com</a></p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    PUG Night is a volunteer-run group that meets at <a href="https://www.heatsynclabs.org/">HeatSync Labs</a>. A liability waiver is required before using tools. Anyone under 18 must have a guardian.
+  </div>
+</footer>
+
+<script>
+  // The generic Design → Slice → Print signup form (used by every signup button)
+  const SIGNUP_FORM = "https://forms.gle/otURjdDXgLFD2WoT9";
+  document.querySelectorAll(".js-signup").forEach(a => a.href = SIGNUP_FORM);
+
+  // Upcoming themed classes. Each one shows from the previous PUG Night until its date, then disappears.
+  // date = the PUG Night (YYYY-MM-DD)
+  const MAKES = [
+    {
+      date: "2026-11-05",
+      emoji: "🦃",
+      title: "Thanksgiving",
+      blurb: "Customize a fall leaf with your own word, then slice and print it as a keychain or a suction-cup hook. Or print a clicky Thanksgiving fidget with a real keyboard switch inside.",
+    },
+    {
+      date: "2026-12-03",
+      emoji: "🎄",
+      title: "Holiday edition",
+      blurb: "[WHAT WE'RE MAKING: e.g. customize an ornament or gift tag with a name, then slice and print it to take home.]",
+    },
+  ];
+
+  // First Thursday of a given month (month is 0-based)
+  function firstThursday(year, month) {
+    const d = new Date(year, month, 1);
+    d.setDate(1 + ((4 - d.getDay() + 7) % 7));
+    return d;
+  }
+
+  // Next PUG Night, counting today as upcoming until the day is over
+  const today = new Date(); today.setHours(0, 0, 0, 0);
+  let next = firstThursday(today.getFullYear(), today.getMonth());
+  if (next < today) next = firstThursday(today.getFullYear(), today.getMonth() + 1);
+
+  const fmt = { weekday: "long", month: "long", day: "numeric" };
+  document.getElementById("next-date").textContent = "Next: " + next.toLocaleDateString("en-US", fmt);
+
+  // Show the make for the next PUG Night, if there is one
+  const iso = d => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+  const make = MAKES.find(m => m.date === iso(next));
+  if (make) {
+    const slot = document.getElementById("make-slot");
+    slot.className = "make";
+    slot.innerHTML =
+      `<p class="meta">This month's theme · ${next.toLocaleDateString("en-US", fmt)}</p>` +
+      `<h3>${make.emoji} ${make.title}</h3>` +
+      `<p style="margin:0">${make.blurb}</p>`;
+  }
+</script>
+</body>
+</html>
