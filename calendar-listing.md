@@ -16,7 +16,7 @@ The site link points at the GitHub Pages address. Update it if you move to a cus
 
 **PUG Night: 3D Printing Night at HeatSync**
 
-It's free and open to everyone, on the first Thursday of every month.
+It's free and open to everyone, on the first Thursday of every month at 7 PM.
 
 Curious about 3D printing, or already deep in it? Come hang out with people who love this hobby. Bring a failed print, a printer that's acting up, a model idea, or just your curiosity. Any printer brand is welcome, and you don't need to own one.
 

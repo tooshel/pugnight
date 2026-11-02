@@ -14,7 +14,6 @@ A website and planning files for PUG Night (Prusa User Group) at HeatSync Labs, 
 - **Next date:** this updates automatically. The page works out the next first Thursday on its own.
 - **Signup form:** set `SIGNUP_FORM` near the bottom of `index.html`. Every signup button uses it.
 - **Themed class:** add an entry to the `MAKES` list right below it. It shows up until that night, then hides itself. With no entry, the class section stays generic.
-- **TODO placeholder:** `[TIME]` (on the site and in the announcement)
 
 ## Hosting (GitHub Pages)
 
