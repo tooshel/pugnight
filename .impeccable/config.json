@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "all-caps-body",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-02T06:03:45.888Z",
+        "reason": "Claude triage: only uppercase text is the short .eyebrow label above the h1, not body copy"
+      }
+    ]
+  }
+}

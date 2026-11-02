@@ -6,7 +6,7 @@ A website and planning files for PUG Night (Prusa User Group) at HeatSync Labs, 
 |------|------------|
 | `index.html` | The website. It's a single file with no build step. |
 | `calendar-listing.md` | Calendar text: the generic version plus the Nov and Dec themed blocks |
-| `2026-11-thanksgiving-announcement.md` | Mailing list and Meetup posts for November |
+| `2026-11-thanksgiving-announcement.md` | November announcement: a long email version and a short Slack/social version |
 | `signup-form.md` | The Design → Slice → Print signup form (mirrors the live Google Form) |
 
 ## Updating the site
@@ -14,7 +14,7 @@ A website and planning files for PUG Night (Prusa User Group) at HeatSync Labs, 
 - **Next date:** this updates automatically. The page works out the next first Thursday on its own.
 - **Signup form:** set `SIGNUP_FORM` near the bottom of `index.html`. Every signup button uses it.
 - **Themed class:** add an entry to the `MAKES` list right below it. It shows up until that night, then hides itself. With no entry, the class section stays generic.
-- **TODO placeholders:** `[TIME]`, `[MAILING LIST LINK]`, `[MEETUP LINK]`
+- **TODO placeholder:** `[TIME]` (on the site and in the announcement)
 
 ## Hosting (GitHub Pages)
 

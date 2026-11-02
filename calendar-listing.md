@@ -4,11 +4,11 @@ There are three versions. They share the same text and differ only in the **This
 
 - **November 2026:** Version A (Thanksgiving)
 - **December 2026:** Version B (Christmas)
-- **January–September 2027:** Version C (generic). Themed classes go out on the mailing list instead.
+- **January–September 2027:** Version C (generic). Themed classes get announced on the website and emailed to people who filled out the form.
 - **October 2027:** decide whether to bring back a themed block for Halloween
 
 The signup form is generic, so its link stays in every version. The FAQ and longer explanations live on the website.
-Replace `[SITE]` with the real URL. The form link is already filled in.
+The site link points at the GitHub Pages address. Update it if you move to a custom domain.
 
 ---
 
@@ -31,10 +31,10 @@ At a typical PUG Night we:
 
 PUG stands for Prusa User Group, but the hosts just love the hobby. Everyone is welcome, Bambu owners included. :)
 
-More info, FAQ, and the mailing list: [SITE]
+More info and FAQ: https://tooshel.github.io/pugnight/
 Questions? Sheldon (sheldon@tooshel.com) or Michelle (Mmueller1227@gmail.com)
 
-Sign up to get notices about events you're interested in. A liability waiver is required before using tools. Anyone under 18 must have a guardian.
+Sign up to get notices about events you're interested in (https://www.heatsynclabs.org/register/). A liability waiver is required before using tools. Anyone under 18 must have a guardian.
 
 ---
 

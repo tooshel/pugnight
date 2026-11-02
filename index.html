@@ -8,7 +8,7 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧊</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,700;112,800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
 <style>
   :root {
     --bg: #fbf7f2;
@@ -39,9 +39,9 @@
     margin: 0;
     background: var(--bg);
     color: var(--ink);
-    font: 400 17px/1.6 Inter, system-ui, sans-serif;
+    font: 400 17px/1.6 "Atkinson Hyperlegible", system-ui, sans-serif;
   }
-  h1, h2, h3 { font-family: "Space Grotesk", system-ui, sans-serif; line-height: 1.15; margin: 0 0 .5em; }
+  h1, h2, h3 { font-family: Archivo, system-ui, sans-serif; font-stretch: 112%; font-weight: 800; line-height: 1.15; margin: 0 0 .5em; }
   a { color: var(--accent); }
   .wrap { max-width: 880px; margin: 0 auto; padding: 0 20px; }
 
@@ -61,7 +61,7 @@
     background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
     padding: 14px 18px; margin-bottom: 24px;
   }
-  .next strong { font-family: "Space Grotesk", sans-serif; font-size: 20px; }
+  .next strong { font-family: Archivo, sans-serif; font-stretch: 112%; font-size: 20px; }
   .next span { color: var(--muted); }
   .btns { display: flex; flex-wrap: wrap; gap: 12px; }
   .btn {
@@ -75,7 +75,7 @@
   section h2 { font-size: clamp(26px, 4vw, 34px); }
   .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 24px; }
   .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }
-  .card h3 { font-size: 19px; margin-bottom: .3em; }
+  .card h3 { font-size: 19px; font-weight: 700; margin-bottom: .3em; }
   .card p { margin: 0; color: var(--muted); }
 
   .make { background: var(--accent-soft); border: 2px solid var(--accent); border-radius: var(--radius); padding: 24px; margin-top: 24px; }
@@ -87,7 +87,7 @@
     position: absolute; top: 16px; left: 20px;
     width: 30px; height: 30px; border-radius: 50%;
     background: var(--accent); color: var(--accent-ink);
-    font: 700 16px/30px "Space Grotesk", sans-serif; text-align: center;
+    font: 800 16px/30px Archivo, sans-serif; text-align: center;
   }
   .signup-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; margin: 24px 0 0; }
   .signup-row .fine { flex: 1 1 260px; }
@@ -113,11 +113,11 @@
     <p class="lede">A free 3D printing night on the first Thursday of every month. Bring a failed print, a printer that's acting up, a model idea, or just your curiosity. Any printer, any experience level.</p>
     <div class="next">
       <strong id="next-date">First Thursday of every month</strong>
-      <span><!-- TODO: time -->[TIME] · HeatSync Labs, Mesa</span>
+      <span><!-- TODO: time -->[TIME] · <a href="https://maps.google.com/?q=HeatSync+Labs,+108+W+Main+St,+Mesa,+AZ+85201">HeatSync Labs, 108 W Main St, Mesa</a></span>
     </div>
     <div class="btns">
       <a class="btn primary" href="#class">Take the free class</a>
-      <a class="btn ghost" href="#mailing-list">Get on the mailing list</a>
+      <a class="btn ghost" href="#contact">Say hi</a>
     </div>
   </div>
 </header>
@@ -197,24 +197,20 @@
 
       <details>
         <summary>Anything I need to do before using tools?</summary>
-        <p>HeatSync requires a liability waiver before you use any tools. It takes a minute, and you only have to sign it once.</p>
+        <p>HeatSync requires a liability waiver before you use any tools. It takes a minute, and you only have to sign it once. You can also <a href="https://www.heatsynclabs.org/register/">sign up at HeatSync</a> to get notices about events you're interested in.</p>
       </details>
     </div>
   </section>
 
-  <section id="mailing-list">
+  <section id="contact">
     <div class="wrap">
-      <h2>Stay in the loop</h2>
-      <p>Class announcements and monthly themes go out on the mailing list first.</p>
-      <div class="btns">
-        <!-- TODO: real links -->
-        <a class="btn primary" href="[MAILING LIST LINK]">Join the mailing list</a>
-        <a class="btn ghost" href="[MEETUP LINK]">Find us on Meetup</a>
-      </div>
+      <h2>Questions? Just email us</h2>
+      <p>We're two volunteers, not a company. Write to either of us about PUG Night, the class, or a printer problem you want to bring in.</p>
       <div class="contact">
         <div class="card"><h3>Sheldon</h3><p><a href="mailto:sheldon@tooshel.com">sheldon@tooshel.com</a></p></div>
         <div class="card"><h3>Michelle</h3><p><a href="mailto:Mmueller1227@gmail.com">Mmueller1227@gmail.com</a></p></div>
       </div>
+      <p class="fine" style="margin-top:24px">Want to hear about other classes at HeatSync? Join their <a href="https://www.heatsynclabs.org/register/">class interest list</a> or check the <a href="https://www.heatsynclabs.org/calendar">HeatSync calendar</a>.</p>
     </div>
   </section>
 </main>

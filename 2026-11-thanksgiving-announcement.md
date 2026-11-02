@@ -1,10 +1,10 @@
 # November PUG Night Announcement (Thanksgiving)
 
-Fill in before posting: **[TIME]** and **[SITE]**. The form link is already filled in.
+Fill in before posting: **[TIME]**. The form and site links are already filled in.
 
 ---
 
-## Mailing list version
+## Long version (email, HeatSync mailing list)
 
 **Subject:** New at PUG Night: a free Design → Slice → Print class (Thanksgiving edition, this Thursday)
 
@@ -29,11 +29,11 @@ As always, a liability waiver is required before using tools, and anyone under 1
 See you Thursday!
 Sheldon & Michelle
 
-More info: [SITE] · sheldon@tooshel.com · Mmueller1227@gmail.com
+More info: https://tooshel.github.io/pugnight/ · sheldon@tooshel.com · Mmueller1227@gmail.com
 
 ---
 
-## Meetup post version (shorter)
+## Short version (Slack, social media, group chats)
 
 🦃 **New this Thursday: a free Design → Slice → Print class at PUG Night!**
 
