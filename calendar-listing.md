@@ -51,8 +51,8 @@ Use Version C, but put this block right after the first line ("It's free and ope
 
 Use Version C, but put this block right after the first line:
 
-> **🎄 This month's Design → Slice → Print: Holiday edition (Thu, Dec 3)**
-> [WHAT WE'RE MAKING: e.g. customize an ornament or gift tag with a name, then slice and print it to take home]. It's beginner friendly, and the filament is on us. Spots are limited: **sign up at https://forms.gle/otURjdDXgLFD2WoT9**
+> **🎄 This month's Design → Slice → Print: Reindeer gift bag clips (Thu, Dec 3)**
+> Customize a reindeer clip with your own name, then slice and print it to keep your gift bags closed. We made a few at the November PUG Night and people loved them. It's beginner friendly, and the filament is on us. Spots are limited: **sign up at https://forms.gle/otURjdDXgLFD2WoT9**
 
 ---
 
