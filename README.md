@@ -1,6 +1,6 @@
-# PUG Night
+# Printing Night
 
-A website and planning files for PUG Night (Prusa User Group) at HeatSync Labs, held the first Thursday of every month.
+A website and planning files for Printing Night (formerly Printing Night) at HeatSync Labs, held the first Thursday of every month.
 
 | File | What it is |
 |------|------------|

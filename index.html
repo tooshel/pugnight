@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PUG Night · 3D Printing at HeatSync</title>
+<title>Printing Night · 3D Printing at HeatSync</title>
 <meta name="description" content="A free 3D printing night at HeatSync Labs, first Thursday of every month at 7 PM. Troubleshooting, maintenance, CAD help, and hands-on classes. Any printer, any experience level.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧊</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -108,8 +108,8 @@
 
 <header>
   <div class="wrap hero">
-    <p class="eyebrow">Prusa User Group · HeatSync Labs</p>
-    <h1>PUG Night</h1>
+    <p class="eyebrow">3D Printing Meetup · HeatSync Labs</p>
+    <h1>Printing Night</h1>
     <p class="lede">A free 3D printing night on the first Thursday of every month. Bring a failed print, a printer that's acting up, a model idea, or just your curiosity. Any printer, any experience level.</p>
     <div class="next">
       <strong id="next-date">First Thursday of every month</strong>
@@ -125,7 +125,7 @@
 <main>
   <section>
     <div class="wrap">
-      <h2>What happens at PUG Night</h2>
+      <h2>What happens at Printing Night</h2>
       <p>It's a room full of people who love this hobby, plus plenty of space, bright lights, and a whole makerspace of tools. Come for an hour or stay all night.</p>
       <div class="grid">
         <div class="card"><h3>Fix failed prints</h3><p>Stringing, warping, spaghetti, layer shifts. Bring the evidence and we'll figure it out together.</p></div>
@@ -151,7 +151,7 @@
       <div id="make-slot"></div>
       <p class="signup-row">
         <a class="btn primary js-signup" href="https://forms.gle/otURjdDXgLFD2WoT9">I'm interested, sign me up</a>
-        <span class="fine">We only have a few printers, so spots are limited. Regular PUG Night is always drop-in.</span>
+        <span class="fine">We only have a few printers, so spots are limited. Regular Printing Night is always drop-in.</span>
       </p>
     </div>
   </section>
@@ -182,7 +182,7 @@
 
       <details>
         <summary>Does it cost anything?</summary>
-        <p>No. PUG Night and the Design → Slice → Print class are both free.</p>
+        <p>No. Printing Night and the Design → Slice → Print class are both free.</p>
       </details>
 
       <details>
@@ -205,7 +205,7 @@
   <section id="contact">
     <div class="wrap">
       <h2>Questions? Just email us</h2>
-      <p>We're two volunteers, not a company. Write to either of us about PUG Night, the class, or a printer problem you want to bring in.</p>
+      <p>We're two volunteers, not a company. Write to either of us about Printing Night, the class, or a printer problem you want to bring in.</p>
       <div class="contact">
         <div class="card"><h3>Sheldon</h3><p><a href="mailto:sheldon@tooshel.com">sheldon@tooshel.com</a></p></div>
         <div class="card"><h3>Michelle</h3><p><a href="mailto:Mmueller1227@gmail.com">Mmueller1227@gmail.com</a></p></div>
@@ -217,7 +217,7 @@
 
 <footer>
   <div class="wrap">
-    PUG Night is a volunteer-run group that meets at <a href="https://www.heatsynclabs.org/">HeatSync Labs</a>. A liability waiver is required before using tools. Anyone under 18 must have a guardian.
+    Printing Night is a volunteer-run group that meets at <a href="https://www.heatsynclabs.org/">HeatSync Labs</a>. A liability waiver is required before using tools. Anyone under 18 must have a guardian.
   </div>
 </footer>
 
@@ -226,8 +226,8 @@
   const SIGNUP_FORM = "https://forms.gle/otURjdDXgLFD2WoT9";
   document.querySelectorAll(".js-signup").forEach(a => a.href = SIGNUP_FORM);
 
-  // Upcoming themed classes. Each one shows from the previous PUG Night until its date, then disappears.
-  // date = the PUG Night (YYYY-MM-DD)
+  // Upcoming themed classes. Each one shows from the previous Printing Night until its date, then disappears.
+  // date = the Printing Night (YYYY-MM-DD)
   const MAKES = [
     {
       date: "2026-11-05",
@@ -239,7 +239,7 @@
       date: "2026-12-03",
       emoji: "🎄",
       title: "Reindeer gift bag clips",
-      blurb: "Customize a reindeer clip with your own name, then slice and print it to keep your gift bags closed. We made a few at the November PUG Night and people loved them.",
+      blurb: "Customize a reindeer clip with your own name, then slice and print it to keep your gift bags closed. We made a few at the November Printing Night and people loved them.",
     },
   ];
 
@@ -250,7 +250,7 @@
     return d;
   }
 
-  // Next PUG Night, counting today as upcoming until the day is over
+  // Next Printing Night, counting today as upcoming until the day is over
   const today = new Date(); today.setHours(0, 0, 0, 0);
   let next = firstThursday(today.getFullYear(), today.getMonth());
   if (next < today) next = firstThursday(today.getFullYear(), today.getMonth() + 1);
@@ -258,7 +258,7 @@
   const fmt = { weekday: "long", month: "long", day: "numeric" };
   document.getElementById("next-date").textContent = "Next: " + next.toLocaleDateString("en-US", fmt);
 
-  // Show the make for the next PUG Night, if there is one
+  // Show the make for the next Printing Night, if there is one
   const iso = d => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
   const make = MAKES.find(m => m.date === iso(next));
   if (make) {

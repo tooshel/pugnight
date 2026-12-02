@@ -4,8 +4,8 @@
 
 This is the live Google Form. One generic form covers every month, so the link can stay in the calendar and on the website all year.
 
-**Form title:** PUG Night Monthly Make Signup
-**Form description:** Free hands-on class at PUG Night (first Thursday of the month, HeatSync). Spots are limited because we only have a few printers. You don't need to sign up just to attend PUG Night. This is just to let us know you are interested in learning how to use a Prusa and want to participate in our Design → Slice → Print class!
+**Form title:** Printing Night Monthly Make Signup
+**Form description:** Free hands-on class at Printing Night (first Thursday of the month, HeatSync). Spots are limited because we only have a few printers. You don't need to sign up just to attend Printing Night. This is just to let us know you are interested in learning how to use a Prusa and want to participate in our Design → Slice → Print class!
 
 | # | Question | Type | Options |
 |---|----------|------|---------|
@@ -16,13 +16,13 @@ This is the live Google Form. One generic form covers every month, so the link c
 | 5 | Are you bringing your own printer? | Multiple choice | No / Yes: Prusa / Yes: other (Bambu, Creality, Voron, etc.) |
 | 6 | Is the person attending under 18? Note that you must stay with your child! | Multiple choice | Yes / No |
 | 7 | Ideas for future monthly themes? | Short answer | |
-| 8 | Want to hear about future PUG Nights and makes? | Checkboxes | Yes, sign me up for the mailing list (see tweak below) |
+| 8 | Want to hear about future Printing Nights and makes? | Checkboxes | Yes, sign me up for the mailing list (see tweak below) |
 
 **Left off on purpose:** the liability waiver (it's already standard on all HeatSync events), phone number, and address.
 
 ## Suggested tweaks
 
-- **Question 8:** there's no PUG mailing list, so reword the option to something like "Yes, email me about future classes." Then you and Michelle can just email those people directly.
+- **Question 8:** there's no Printing Night mailing list, so reword the option to something like "Yes, email me about future classes." Then you and Michelle can just email those people directly.
 - **Required:** make Name, Email, Experience, Bringing a printer, and Under 18 required. Leave 3, 7, and 8 optional.
 - **Email:** the label now says why you ask, which is nice. Also turn on response validation (Short answer → ⋮ → Response validation → Text → Email). Otherwise one typo and you can't reach them.
 - **Title:** "Monthly Make Signup" works, but "Design → Slice → Print Class Signup" matches everything else.

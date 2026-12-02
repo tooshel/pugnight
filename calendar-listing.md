@@ -1,4 +1,4 @@
-# PUG Night: Calendar Listing
+# Printing Night: Calendar Listing
 
 There are three versions. They share the same text and differ only in the **This month** block.
 
@@ -14,13 +14,13 @@ The site link points at the GitHub Pages address. Update it if you move to a cus
 
 ## Version C: Generic (the base every version uses)
 
-**PUG Night: 3D Printing Night at HeatSync**
+**Printing Night: 3D Printing at HeatSync**
 
 It's free and open to everyone, on the first Thursday of every month at 7 PM.
 
 Curious about 3D printing, or already deep in it? Come hang out with people who love this hobby. Bring a failed print, a printer that's acting up, a model idea, or just your curiosity. Any printer brand is welcome, and you don't need to own one.
 
-At a typical PUG Night we:
+At a typical Printing Night we:
 - Figure out why a print failed and fix it
 - Do printer maintenance and tune-ups
 - Help each other with CAD and modeling
@@ -29,7 +29,7 @@ At a typical PUG Night we:
 
 **Want to learn to make something from scratch?** Try our free **Design → Slice → Print** class. You customize a model, slice it, print it on a Prusa, and take it home. Printer space is limited, so let us know you're interested: https://forms.gle/otURjdDXgLFD2WoT9
 
-PUG stands for Prusa User Group, but the hosts just love the hobby. Everyone is welcome, Bambu owners included. :)
+Everyone is welcome, Bambu owners included. :)
 
 More info and FAQ: https://tooshel.github.io/pugnight/
 Questions? Sheldon (sheldon@tooshel.com) or Michelle (Mmueller1227@gmail.com)
@@ -52,7 +52,7 @@ Use Version C, but put this block right after the first line ("It's free and ope
 Use Version C, but put this block right after the first line:
 
 > **🎄 This month's Design → Slice → Print: Reindeer gift bag clips (Thu, Dec 3)**
-> Customize a reindeer clip with your own name, then slice and print it to keep your gift bags closed. We made a few at the November PUG Night and people loved them. It's beginner friendly, and the filament is on us. Spots are limited: **sign up at https://forms.gle/otURjdDXgLFD2WoT9**
+> Customize a reindeer clip with your own name, then slice and print it to keep your gift bags closed. We made a few at the November Printing Night and people loved them. It's beginner friendly, and the filament is on us. Spots are limited: **sign up at https://forms.gle/otURjdDXgLFD2WoT9**
 
 ---
 
